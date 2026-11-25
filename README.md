@@ -63,7 +63,7 @@ Selected backend, distributed systems, and software engineering projects.
     <!-- PROJECT 1 -->
     <td width="50%" valign="top">
       <h3 align="left">
-        📦 <a href="https://github.com/YOUR_GITHUB_USERNAME/Lightweight-Kafka-like-messaging">Lightweight Kafka-like Messaging</a>
+        📦 <a href="https://github.com/ChaurasiaAdarsh/Lightweight-Kafka-like-messaging">Lightweight Kafka-like Messaging</a>
       </h3>
       <p>
         A lightweight Kafka-inspired messaging system featuring a custom in-memory message broker, a reusable Publisher/Subscriber client library, and a shared Spring Boot starter module.
@@ -80,13 +80,13 @@ Selected backend, distributed systems, and software engineering projects.
         </ul>
       </details>
       <br />
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Lightweight-Kafka-like-messaging"><b>View Repository &rarr;</b></a>
+      <a href="https://github.com/ChaurasiaAdarsh/Lightweight-Kafka-like-messaging"><b>View Repository &rarr;</b></a>
     </td>
 
     <!-- PROJECT 2 -->
     <td width="50%" valign="top">
       <h3 align="left">
-        🤖 <a href="https://github.com/YOUR_GITHUB_USERNAME/AI-API-Testing-Agent">AI API Testing Agent</a>
+        🤖 <a href="https://github.com/ChaurasiaAdarsh/GenAI">AI API Testing Agent</a>
       </h3>
       <p>
         An autonomous AI-powered API contract intelligence and testing agent. Parses OpenAPI specs, synthesizes positive/negative/boundary test suites via Spring AI & Ollama, and executes deterministic validation.
@@ -103,7 +103,7 @@ Selected backend, distributed systems, and software engineering projects.
         </ul>
       </details>
       <br />
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/AI-API-Testing-Agent"><b>View Repository &rarr;</b></a>
+      <a href="https://github.com/ChaurasiaAdarsh/GenAI"><b>View Repository &rarr;</b></a>
     </td>
   </tr>
 
@@ -111,7 +111,7 @@ Selected backend, distributed systems, and software engineering projects.
     <!-- PROJECT 3 -->
     <td width="50%" valign="top">
       <h3 align="left">
-        📡 <a href="https://github.com/YOUR_GITHUB_USERNAME/Cellular-device-blocking-simulation">Cellular Device Blocking Simulation</a>
+        📡 <a href="https://github.com/ChaurasiaAdarsh/Blocking-app">Cellular Device Blocking Simulation</a>
       </h3>
       <p>
         An architectural simulation and demonstration platform for mobile device IMEI lifecycle management (Blocking and Unblocking) across 4G and 5G cellular network concepts.
@@ -128,13 +128,13 @@ Selected backend, distributed systems, and software engineering projects.
         </ul>
       </details>
       <br />
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Cellular-device-blocking-simulation"><b>View Repository &rarr;</b></a>
+      <a href="https://github.com/ChaurasiaAdarsh/Blocking-app"><b>View Repository &rarr;</b></a>
     </td>
 
     <!-- PROJECT 4 -->
     <td width="50%" valign="top">
       <h3 align="left">
-        🎮 <a href="https://github.com/YOUR_GITHUB_USERNAME/Gamified-Learning-Platform">Gamified Learning Platform</a>
+        🎮 <a href="https://github.com/ChaurasiaAdarsh/Gamified">Gamified Learning Platform</a>
       </h3>
       <p>
         A full-stack interactive educational application combining game mechanics with progressive learning modules, built as an installable Progressive Web App (PWA).
@@ -151,7 +151,7 @@ Selected backend, distributed systems, and software engineering projects.
         </ul>
       </details>
       <br />
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Gamified-Learning-Platform"><b>View Repository &rarr;</b></a>
+      <a href="https://github.com/ChaurasiaAdarsh/Gamified"><b>View Repository &rarr;</b></a>
     </td>
   </tr>
 </table>
@@ -165,12 +165,12 @@ Selected backend, distributed systems, and software engineering projects.
 
 | Project | Domain | Technologies | Overview |
 | :--- | :--- | :--- | :--- |
-| **[E-commerce Microservices](https://github.com/YOUR_GITHUB_USERNAME/ecommerce-microservices)** | Distributed Systems | `Spring Boot` `Eureka` `WebClient` | Modular microservices system utilizing Eureka for service discovery, dynamic routing, and inter-service HTTP communication via WebClient. |
-| **[Employee Management System](https://github.com/YOUR_GITHUB_USERNAME/employee-management-system)** | Web Architecture | `PHP` `JavaScript` `SQL` | Enterprise management platform featuring role-based employee/admin dashboards, attendance tracking, and task lifecycle management. |
-| **[MNIST Digit Recognizer](https://github.com/YOUR_GITHUB_USERNAME/mnist-digit-recognizer)** | Computer Vision / ML | `Python` `TensorFlow` `OpenCV` | Convolutional Neural Network (CNN) pipeline that preprocesses canvas inputs and predicts handwritten digits with high accuracy. |
-| **[ChefClaude](https://github.com/YOUR_GITHUB_USERNAME/chef-claude)** | Generative AI | `React` `Hugging Face API` | Interactive AI-powered recipe generator recommending structured recipes from user-selected pantry ingredients. |
-| **[Smart Home Automation](https://github.com/YOUR_GITHUB_USERNAME/smart-home-automation)** | IoT / Computer Vision | `Python` `OpenCV` `MediaPipe` `ESP8266` | Contactless gesture-controlled automation prototype communicating real-time hand-tracking vectors to microcontroller relays. |
-| **[Tenzies](https://github.com/YOUR_GITHUB_USERNAME/tenzies-game)** | Frontend Engineering | `React` `JavaScript` `CSS3` | Fast-paced interactive dice game exploring lightweight component rendering, state synchronicity, and win-condition algorithms. |
+| **[E-commerce Microservices](https://github.com/ChaurasiaAdarsh/ecommerce-microservices)** | Distributed Systems | `Spring Boot` `Eureka` `WebClient` | Modular microservices system utilizing Eureka for service discovery, dynamic routing, and inter-service HTTP communication via WebClient. |
+| **[Employee Management System](https://github.com/ChaurasiaAdarsh/employee-management-system)** | Web Architecture | `PHP` `JavaScript` `SQL` | Enterprise management platform featuring role-based employee/admin dashboards, attendance tracking, and task lifecycle management. |
+| **[MNIST Digit Recognizer](https://github.com/ChaurasiaAdarsh/digit-project)** | Computer Vision / ML | `Python` `TensorFlow` `OpenCV` | Convolutional Neural Network (CNN) pipeline that preprocesses canvas inputs and predicts handwritten digits with high accuracy. |
+| **[ChefClaude](https://github.com/ChaurasiaAdarsh/ChefClaude)** | Generative AI | `React` `Hugging Face API` | Interactive AI-powered recipe generator recommending structured recipes from user-selected pantry ingredients. |
+| **[Smart Home Automation](https://github.com/ChaurasiaAdarsh/ML_iot)** | IoT / Computer Vision | `Python` `OpenCV` `MediaPipe` `ESP8266` | Contactless gesture-controlled automation prototype communicating real-time hand-tracking vectors to microcontroller relays. |
+| **[Tenzies](https://github.com/ChaurasiaAdarsh/Tenzies)** | Frontend Engineering | `React` `JavaScript` `CSS3` | Fast-paced interactive dice game exploring lightweight component rendering, state synchronicity, and win-condition algorithms. |
 
 </details>
 
@@ -250,9 +250,9 @@ A brief overview of the principles guiding my work:
 
   <!-- Contribution Grid Snake Animation -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 
   <br /><br />
@@ -261,21 +261,21 @@ A brief overview of the principles guiding my work:
   <table border="0">
     <tr>
       <td valign="top">
-        <a href="https://github.com/YOUR_GITHUB_USERNAME">
-          <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&bg_color=00000000&border_color=334155&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&count_private=true&hide_border=false" alt="GitHub Stats" height="165" />
+        <a href="https://github.com/ChaurasiaAdarsh">
+          <img src="https://github-readme-stats.vercel.app/api?username=ChaurasiaAdarsh&show_icons=true&theme=transparent&bg_color=00000000&border_color=334155&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&count_private=true&hide_border=false" alt="GitHub Stats" height="165" />
         </a>
       </td>
       <td valign="top">
-        <a href="https://github.com/YOUR_GITHUB_USERNAME">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&bg_color=00000000&border_color=334155&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&hide_border=false" alt="Top Languages" height="165" />
+        <a href="https://github.com/ChaurasiaAdarsh">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaurasiaAdarsh&layout=compact&theme=transparent&bg_color=00000000&border_color=334155&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&hide_border=false" alt="Top Languages" height="165" />
         </a>
       </td>
     </tr>
   </table>
 
   <!-- Streak Stats Card -->
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=transparent&background=00000000&border=334155&stroke=334155&ring=38bdf8&fire=38bdf8&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak Stats" />
+  <a href="https://github.com/ChaurasiaAdarsh">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ChaurasiaAdarsh&theme=transparent&background=00000000&border=334155&stroke=334155&ring=38bdf8&fire=38bdf8&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak Stats" />
   </a>
 
 </div>
@@ -291,7 +291,7 @@ A brief overview of the principles guiding my work:
 I'm always open to discussing backend engineering, enterprise software design, distributed messaging patterns, or tech opportunities.
 
 <div align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/ChaurasiaAdarsh">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;
@@ -299,7 +299,7 @@ I'm always open to discussing backend engineering, enterprise software design, d
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:adarsh.chaurasia.it@ghrcem.raisoni.net">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
