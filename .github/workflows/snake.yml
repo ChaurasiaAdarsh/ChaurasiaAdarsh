@@ -1,0 +1,46 @@
+# GitHub Actions Workflow: Contribution Snake Animation
+# File: .github/workflows/snake.yml
+#
+# Generates a snake eating your contribution graph daily and commits it to the 'output' branch.
+#
+# SETUP INSTRUCTIONS:
+# 1. Place this file in your profile repository at: .github/workflows/snake.yml
+# 2. Go to your repository Settings -> Actions -> General -> Workflow permissions:
+#    Select "Read and write permissions" and click "Save".
+# 3. Manually trigger it under the "Actions" tab -> "Generate Snake" -> "Run workflow".
+# 4. Once run, the workflow will push SVGs into a dedicated 'output' branch automatically.
+
+name: Generate Snake Contribution Grid
+
+on:
+  schedule:
+    # Runs every 24 hours at midnight UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate GitHub Contribution Grid Snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Deploy SVGs to Output Branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
