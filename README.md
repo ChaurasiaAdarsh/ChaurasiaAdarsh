@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&animation=fadeIn&fontAlignY=38&fontAlign=50" width="100%"/>
 
   <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&height=50&lines=Hi+there,+I'm+Adarsh+Kumar+Chaurasia;Backend+Developer+%26+Software+Engineer;Backend+Developer+Intern+at+Jio+Platforms+Limited" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&height=50&lines=Hi+there,+I'm+Adarsh+Kumar+Chaurasia;Backend+Developer+%26+Software+Engineer; Backend+Developer+Intern+at+Jio+Platforms+Limited" alt="Typing SVG" />
   <br/>
 
   <!-- Developer Illustration -->
