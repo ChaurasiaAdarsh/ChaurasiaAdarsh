@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&animation=fadeIn&fontAlignY=38&fontAlign=50" width="100%"/>
 
   <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&height=60&lines=Hi+there!+I'm+Adarsh+Kumar+Chaurasia+👋;Backend+Developer+%26+Software+Engineer;Backend+Developer+Intern+%40+Jio+Platforms+Limited+(JPL)" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&height=50&lines=Hi+there,+I'm+Adarsh+Kumar+Chaurasia;Backend+Developer+%26+Software+Engineer;Backend+Developer+Intern+at+Jio+Platforms+Limited" alt="Typing SVG" />
   <br/>
 
   <!-- Developer Illustration -->
@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="mailto:adarsh.chaurasia.it@ghrcem.raisoni.net">
+  <a href="mailto:kumaradarshchaurasia@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;
@@ -33,9 +33,9 @@
 - 💼 **Current Role:** Backend Developer Intern at **Jio Platforms Limited (JPL)**
 - 🎓 **Education:** B.Tech in Information Technology
 - ⚙️ **Core Focus:** Enterprise Java, Spring Boot microservices, high-throughput messaging, and distributed systems
-- 🤖 **Exploration & Research:** Autonomous AI API testing agents, LLM orchestration (Spring AI, Ollama), and network lifecycle simulations
+- 🤖 **Exploration & Research:** Autonomous AI API testing agents, LLM orchestration (Spring AI, Ollama), and cellular network simulations
 - 📍 **Location:** India
-- 📫 **Get in touch:** [adarsh.chaurasia.it@ghrcem.raisoni.net](mailto:adarsh.chaurasia.it@ghrcem.raisoni.net)
+- 📫 **Get in touch:** [kumaradarshchaurasia@gmail.com](mailto:kumaradarshchaurasia@gmail.com)
 
 ---
 
@@ -104,7 +104,7 @@
 
 <div align="center">
   <a href="https://github.com/ChaurasiaAdarsh">
-    <img src="https://github-profile-trophy.vercel.app/?username=ChaurasiaAdarsh&theme=tokyonight&no-frame=true&row=2&column=4" alt="GitHub Trophies" />
+    <img src="https://gh-trophy.cdnsoft.net/?username=ChaurasiaAdarsh&theme=tokyonight&no-frame=true&row=2&column=4" alt="GitHub Trophies" />
   </a>
 </div>
 
@@ -114,7 +114,7 @@
 
 <p align="center">
   <a href="https://github.com/ChaurasiaAdarsh">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChaurasiaAdarsh&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ChaurasiaAdarsh&theme=tokyo-night&custom_title=Activity%20Graph&area=true&hide_border=true" alt="Activity Graph" />
   </a>
 </p>
 
@@ -122,13 +122,13 @@
 
 ## 🐍 Contribution Snake
 
-<p align="center">
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-snake.svg" alt="GitHub contribution grid snake animation" width="100%">
   </picture>
-</p>
+</div>
 
 ---
 
