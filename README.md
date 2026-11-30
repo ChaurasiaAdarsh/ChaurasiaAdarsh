@@ -104,7 +104,7 @@
 
 <div align="center">
   <a href="https://github.com/ChaurasiaAdarsh">
-    <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=ChaurasiaAdarsh&theme=tokyonight&no-frame=true&margin-w=15&row=2&column=4" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy-fork-two.vercel.app/?username=ChaurasiaAdarsh&theme=tokyonight&no-frame=true&margin-w=15&row=2&column=4" alt="GitHub Trophies" />
   </a>
 </div>
 
