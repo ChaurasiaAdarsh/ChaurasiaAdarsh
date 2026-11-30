@@ -104,7 +104,7 @@
 
 <div align="center">
   <a href="https://github.com/ChaurasiaAdarsh">
-    <img src="https://gh-trophy.cdnsoft.net/?username=ChaurasiaAdarsh&theme=tokyonight&no-frame=true&row=2&column=4" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=ChaurasiaAdarsh&theme=tokyonight&no-frame=true&margin-w=15&row=2&column=4" alt="GitHub Trophies" />
   </a>
 </div>
 
@@ -124,9 +124,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-snake.svg" alt="GitHub contribution grid snake animation" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/ChaurasiaAdarsh/ChaurasiaAdarsh/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" width="100%">
   </picture>
 </div>
 
