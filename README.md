@@ -32,6 +32,7 @@
     <a href="#-about-me"><code>About Me</code></a> &bull;
     <a href="#%EF%B8%8F-technologies--tools"><code>Tech Stack</code></a> &bull;
     <a href="#-featured-projects"><code>Featured Projects</code></a> &bull;
+    <a href="#-project-archive--explorations"><code>Project Archive</code></a> &bull;
     <a href="#-github-insights--statistics"><code>Stats & Activity</code></a> &bull;
     <a href="#-contribution-snake"><code>Snake Game</code></a>
   </p>
@@ -88,32 +89,136 @@ motto: "Simplicity and determinism are prerequisites for reliability."
 
 ## 🚀 Featured Projects
 
-Selected engineering and distributed architecture projects:
+Explore my core distributed systems, AI-driven automation, and telecom engineering work. Click on **Architecture & Features** to explore technical details.
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%" valign="top">
+<br/>
+
+<!-- FLAGSHIP PROJECTS GRID -->
+<table width="100%">
+  <!-- ROW 1 -->
+  <tr>
+    <!-- Project 1: Kafka-like Messaging -->
+    <td width="50%" valign="top">
+      <div align="center">
         <a href="https://github.com/ChaurasiaAdarsh/Lightweight-Kafka-like-messaging">
           <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChaurasiaAdarsh&repo=Lightweight-Kafka-like-messaging&theme=tokyonight&hide_border=true" width="100%" />
         </a>
-        <br/>
-        <p align="left">
-          <sub>📦 <b>Kafka-Inspired Messaging System:</b> Custom in-memory message broker with partition queues, reusable Pub/Sub client library, and Spring Boot starter.</sub>
-        </p>
-      </td>
-      <td width="50%" valign="top">
+      </div>
+      <p align="left">
+        <b>📦 Lightweight Kafka-like Messaging System</b><br/>
+        A decoupled, high-throughput pub/sub system featuring a custom in-memory message broker with partition queues, consumer groups, and Spring Boot auto-configuration.
+      </p>
+      <p>
+        <code>Java 21</code> &bull; <code>Spring Boot</code> &bull; <code>Pub/Sub</code> &bull; <code>Broker</code> &bull; <code>Multi-Module</code>
+      </p>
+      <details>
+        <summary><b>🔍 Architecture & Highlights ▾</b></summary>
+        <ul>
+          <li>Engineered an in-memory broker supporting partition routing and consumer offset commits.</li>
+          <li>Built a reusable publisher/subscriber client SDK for zero-boilerplate integration.</li>
+          <li>Packaged as an enterprise Spring Boot starter with concurrency-safe processing.</li>
+        </ul>
+        <a href="https://github.com/ChaurasiaAdarsh/Lightweight-Kafka-like-messaging"><b>Explore Repository &rarr;</b></a>
+      </details>
+    </td>
+
+    <!-- Project 2: AI API Testing Agent -->
+    <td width="50%" valign="top">
+      <div align="center">
+        <a href="https://github.com/ChaurasiaAdarsh/GenAI">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChaurasiaAdarsh&repo=GenAI&theme=tokyonight&hide_border=true" width="100%" />
+        </a>
+      </div>
+      <p align="left">
+        <b>🤖 Autonomous AI API Testing Agent</b><br/>
+        An intelligent API contract testing agent. Ingests OpenAPI/Swagger schemas, synthesizes comprehensive positive, boundary, and negative test suites using LLMs, and validates live endpoints deterministically.
+      </p>
+      <p>
+        <code>Java</code> &bull; <code>Spring AI</code> &bull; <code>Ollama</code> &bull; <code>OpenAPI</code> &bull; <code>Automated Testing</code>
+      </p>
+      <details>
+        <summary><b>🔍 Architecture & Highlights ▾</b></summary>
+        <ul>
+          <li>Parses raw OpenAPI v3 specifications to extract request schemas, headers, and paths.</li>
+          <li>Orchestrates local LLM prompts via Spring AI to synthesize edge-case payloads.</li>
+          <li>Executes automated validation assertions and outputs structured compliance reports.</li>
+        </ul>
+        <a href="https://github.com/ChaurasiaAdarsh/GenAI"><b>Explore Repository &rarr;</b></a>
+      </details>
+    </td>
+  </tr>
+
+  <!-- ROW 2 -->
+  <tr>
+    <!-- Project 3: Cellular Device Blocking Simulation -->
+    <td width="50%" valign="top">
+      <div align="center">
         <a href="https://github.com/ChaurasiaAdarsh/Cellular-device-blocking-simulation">
           <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChaurasiaAdarsh&repo=Cellular-device-blocking-simulation&theme=tokyonight&hide_border=true" width="100%" />
         </a>
-        <br/>
-        <p align="left">
-          <sub>📡 <b>Cellular Device Lifecycle Simulation:</b> Telecom architecture demonstration simulating IMEI blacklisting/unblacklisting protocols across 4G/5G concepts.</sub>
-        </p>
-      </td>
-    </tr>
-  </table>
-</div>
+      </div>
+      <p align="left">
+        <b>📡 Cellular Device Lifecycle & IMEI Blocking Platform</b><br/>
+        An architectural simulation modeling mobile device IMEI lifecycle management, lost/stolen device blacklisting, and unblacklisting protocols across 4G and 5G network concepts.
+      </p>
+      <p>
+        <code>Java</code> &bull; <code>Spring Boot</code> &bull; <code>Telecom Simulation</code> &bull; <code>React</code> &bull; <code>REST APIs</code>
+      </p>
+      <details>
+        <summary><b>🔍 Architecture & Highlights ▾</b></summary>
+        <ul>
+          <li>Simulates telecom EIR (Equipment Identity Register) check procedures for devices attaching to cell towers.</li>
+          <li>Implements atomic state transitions: Whitelist &rarr; Blacklist &rarr; Greylist.</li>
+          <li>Interactive React frontend connected to Spring Boot backend for real-time status tracking.</li>
+        </ul>
+        <a href="https://github.com/ChaurasiaAdarsh/Cellular-device-blocking-simulation"><b>Explore Repository &rarr;</b></a>
+      </details>
+    </td>
+
+    <!-- Project 4: ChefClaude Generative AI -->
+    <td width="50%" valign="top">
+      <div align="center">
+        <a href="https://github.com/ChaurasiaAdarsh/ChefClaude">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChaurasiaAdarsh&repo=ChefClaude&theme=tokyonight&hide_border=true" width="100%" />
+        </a>
+      </div>
+      <p align="left">
+        <b>🍳 ChefClaude — AI Recipe Studio</b><br/>
+        An interactive culinary web application powered by open-source LLMs (Mixtral-8x7B) that generates tailored recipes and meal prep instructions from user-specified pantry ingredients.
+      </p>
+      <p>
+        <code>React</code> &bull; <code>Hugging Face API</code> &bull; <code>Mixtral-8x7B</code> &bull; <code>TailwindCSS</code>
+      </p>
+      <details>
+        <summary><b>🔍 Architecture & Highlights ▾</b></summary>
+        <ul>
+          <li>Real-time ingredient state management with reactive UI updates.</li>
+          <li>Integrates Hugging Face Inference API with streaming recipe generation.</li>
+          <li>Responsive mobile-first layout designed for kitchen workflows.</li>
+        </ul>
+        <a href="https://github.com/ChaurasiaAdarsh/ChefClaude"><b>Explore Repository &rarr;</b></a>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- INTERACTIVE PROJECT ARCHIVE ACCORDION -->
+<details>
+  <summary><b>📂 Project Archive & Specialized Explorations (Click to Expand) ▾</b></summary>
+  <br/>
+
+  | Status | Project | Domain | Tech Stack | Highlights |
+  | :---: | :--- | :--- | :--- | :--- |
+  | ⚡ | **[E-Commerce Microservices](https://github.com/ChaurasiaAdarsh/ecommerce-microservices)** | Distributed Systems | `Spring Boot`, `Eureka`, `WebClient` | Dynamic service discovery, load-balanced routing, and inter-service HTTP communication. |
+  | 🤖 | **[Smart Home Automation](https://github.com/ChaurasiaAdarsh/ML_iot)** | Computer Vision & IoT | `Python`, `OpenCV`, `MediaPipe`, `ESP8266` | Contactless gesture-recognition tracking hand vectors to toggle microcontroller relays. |
+  | 🧠 | **[MNIST Digit Recognizer](https://github.com/ChaurasiaAdarsh/digit-project)** | Deep Learning / CNN | `Python`, `TensorFlow`, `OpenCV` | Interactive canvas drawing input with real-time CNN feature extraction and digit inference. |
+  | 🏢 | **[Employee Management System](https://github.com/ChaurasiaAdarsh/employee-management-system)** | Web Architecture | `PHP`, `JavaScript`, `SQL` | Role-based RBAC authentication, attendance tracking, and task status lifecycle engine. |
+  | 🎮 | **[Gamified Learning PWA](https://github.com/ChaurasiaAdarsh/Gamified)** | Progressive Web App | `React`, `PWA`, `Service Workers` | Installable offline-capable learning app combining game mechanics and interactive quizzes. |
+  | 🎲 | **[Tenzies Dice Game](https://github.com/ChaurasiaAdarsh/Tenzies)** | Frontend Engineering | `React`, `CSS3` | Fast-paced interactive dice game exploring lightweight state synchronization and win-check algorithms. |
+
+</details>
 
 ---
 
@@ -138,6 +243,16 @@ Selected engineering and distributed architecture projects:
   <!-- Streak Stats Card -->
   <a href="https://github.com/ChaurasiaAdarsh">
     <img src="https://streak-stats.demolab.com?user=ChaurasiaAdarsh&theme=tokyonight&hide_border=true" width="60%" alt="Streak Stats" />
+  </a>
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <a href="https://github.com/ChaurasiaAdarsh">
+    <img src="https://github-profile-trophy-fork-two.vercel.app/?username=ChaurasiaAdarsh&theme=tokyonight&no-frame=true&margin-w=15&row=2&column=4" alt="GitHub Trophies" />
   </a>
 </div>
 
