@@ -76,12 +76,6 @@
   <a href="https://github.com/ChaurasiaAdarsh/ChefClaude">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChaurasiaAdarsh&repo=ChefClaude&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/ChaurasiaAdarsh/ecommerce-microservices">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChaurasiaAdarsh&repo=ecommerce-microservices&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/ChaurasiaAdarsh/ML_iot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ChaurasiaAdarsh&repo=ML_iot&theme=tokyonight&hide_border=true" />
-  </a>
 </div>
 
 ---
